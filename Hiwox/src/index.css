@@ -1,33 +1,33 @@
 
 :root {
-  --color-bg: #0b0514;
-  --color-bg-alt: #110a1f;
-  --color-bg-surface: #1a1030;
-  --color-bg-surface-2: #241645;
-  --color-border: rgba(168, 85, 247, 0.15);
-  --color-border-hover: rgba(168, 85, 247, 0.35);
-  --color-text: #f4edff;
-  --color-text-muted: #b9aad4;
-  --color-text-dim: #8a7aa8;
-  --color-primary: #8b5cf6;
-  --color-primary-hover: #7c3aed;
-  --color-primary-light: #a78bfa;
-  --color-primary-dark: #6d28d9;
-  --color-accent: #ec4899;
-  --color-accent-hover: #db2777;
-  --color-accent-2: #22d3ee;
-  --gradient-primary: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 50%, #6d28d9 100%);
-  --gradient-primary-warm: linear-gradient(135deg, #a855f7 0%, #ec4899 100%);
-  --gradient-text: linear-gradient(135deg, #a78bfa 0%, #f472b6 40%, #22d3ee 100%);
-  --gradient-text-light: linear-gradient(135deg, #c4b5fd 0%, #f9a8d4 40%, #67e8f9 100%);
-  --gradient-hero: radial-gradient(ellipse at 15% 15%, rgba(139, 92, 246, 0.22) 0%, transparent 50%),
-    radial-gradient(ellipse at 85% 20%, rgba(236, 72, 153, 0.18) 0%, transparent 50%),
-    radial-gradient(ellipse at 70% 90%, rgba(34, 211, 238, 0.12) 0%, transparent 50%);
+  --color-bg: #061a18;
+  --color-bg-alt: #0a2724;
+  --color-bg-surface: #103632;
+  --color-bg-surface-2: #17433d;
+  --color-border: rgba(94, 211, 174, 0.16);
+  --color-border-hover: rgba(94, 211, 174, 0.4);
+  --color-text: #effaf5;
+  --color-text-muted: #b4d0c5;
+  --color-text-dim: #7fa397;
+  --color-primary: #14a67a;
+  --color-primary-hover: #0b8a65;
+  --color-primary-light: #62dcb5;
+  --color-primary-dark: #087054;
+  --color-accent: #e9a95a;
+  --color-accent-hover: #d99245;
+  --color-accent-2: #72cbd2;
+  --gradient-primary: linear-gradient(135deg, #16b985 0%, #0e9c82 50%, #087b6c 100%);
+  --gradient-primary-warm: linear-gradient(135deg, #e6b56b 0%, #d98652 100%);
+  --gradient-text: linear-gradient(135deg, #7de2bd 0%, #72cbd2 48%, #e9b56c 100%);
+  --gradient-text-light: linear-gradient(135deg, #c4f3dd 0%, #a8e4e5 48%, #f7d39b 100%);
+  --gradient-hero: radial-gradient(ellipse at 15% 15%, rgba(20, 166, 122, 0.24) 0%, transparent 50%),
+    radial-gradient(ellipse at 85% 20%, rgba(233, 169, 90, 0.16) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 90%, rgba(114, 203, 210, 0.13) 0%, transparent 50%);
   --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.4);
   --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.5);
   --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.6);
-  --shadow-glow: 0 0 40px rgba(139, 92, 246, 0.25);
-  --shadow-glow-accent: 0 0 40px rgba(236, 72, 153, 0.2);
+  --shadow-glow: 0 0 40px rgba(20, 166, 122, 0.25);
+  --shadow-glow-accent: 0 0 40px rgba(233, 169, 90, 0.2);
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -63,7 +63,7 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background-image:
-    radial-gradient(ellipse 80% 60% at 50% -10%, rgba(139, 92, 246, 0.12), transparent 70%);
+    radial-gradient(ellipse 80% 60% at 50% -10%, rgba(20, 166, 122, 0.14), transparent 70%);
 }
 
 img { max-width: 100%; height: auto; display: block; }
@@ -103,8 +103,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .bg-gradient-to-br { background: linear-gradient(to bottom right, var(--tw-from, transparent), var(--tw-to, transparent)); }
-.from-violet-500\/10 { --tw-from: rgba(139, 92, 246, 0.1); }
-.to-fuchsia-500\/10 { --tw-to: rgba(236, 72, 153, 0.1); }
+.from-violet-500\/10 { --tw-from: rgba(20, 166, 122, 0.1); }
+.to-fuchsia-500\/10 { --tw-to: rgba(114, 203, 210, 0.1); }
 .from-rose-500\/10 { --tw-from: rgba(244, 63, 94, 0.1); }
 .to-pink-500\/10 { --tw-to: rgba(236, 72, 153, 0.1); }
 .from-emerald-500\/10 { --tw-from: rgba(16, 185, 129, 0.1); }
@@ -116,7 +116,7 @@ h1, h2, h3, h4, h5, h6 {
 .from-green-500\/10 { --tw-from: rgba(34, 197, 94, 0.1); }
 .to-lime-500\/10 { --tw-to: rgba(132, 204, 22, 0.1); }
 
-.border-violet-500\/20 { border-color: rgba(139, 92, 246, 0.2); }
+.border-violet-500\/20 { border-color: rgba(20, 166, 122, 0.2); }
 .border-rose-500\/20 { border-color: rgba(244, 63, 94, 0.2); }
 .border-emerald-500\/20 { border-color: rgba(16, 185, 129, 0.2); }
 .border-blue-500\/20 { border-color: rgba(59, 130, 246, 0.2); }
@@ -156,8 +156,8 @@ h1, h2, h3, h4, h5, h6 {
 .section-tag {
   display: inline-block;
   padding: 8px 20px;
-  background: rgba(168, 85, 247, 0.1);
-  border: 1px solid rgba(168, 85, 247, 0.25);
+  background: rgba(20, 166, 122, 0.1);
+  border: 1px solid rgba(94, 211, 174, 0.25);
   border-radius: var(--radius-full);
   color: var(--color-primary-light);
   font-size: 13px;

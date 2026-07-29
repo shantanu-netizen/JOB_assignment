@@ -211,7 +211,7 @@ function App() {
             <div className="logo-mark">
               <svg width="22" height="22" viewBox="0 0 48 46" fill="none">
                 <path fill="url(#logoGrad)" d="M25.946 44.938c-.664.845-2.021.375-2.021-.698V33.937a2.26 2.26 0 0 0-2.262-2.262H10.287c-.92 0-1.456-1.04-.92-1.788l7.48-10.471c1.07-1.497 0-3.578-1.842-3.578H1.237c-.92 0-1.456-1.04-.92-1.788L10.013.474c.214-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.471c-1.07 1.498 0 3.579 1.842 3.579h11.377c.943 0 1.473 1.088.89 1.83L25.947 44.94z"/>
-                <defs><linearGradient id="logoGrad" x1="0" y1="0" x2="48" y2="46" gradientUnits="userSpaceOnUse"><stop stopColor="#a855f7"/><stop offset="1" stopColor="#6d28d9"/></linearGradient></defs>
+                <defs><linearGradient id="logoGrad" x1="0" y1="0" x2="48" y2="46" gradientUnits="userSpaceOnUse"><stop stopColor="#62dcb5"/><stop offset="1" stopColor="#087054"/></linearGradient></defs>
               </svg>
             </div>
             <span className="logo-text">HiWox</span>
@@ -284,6 +284,13 @@ function App() {
             </div>
           </div>
           <div className={`hero-visual reveal-anim ${revealed.heroVisual ? 'active' : ''}`} data-reveal-id="heroVisual">
+            <div className="hero-photo-frame">
+              <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1400&q=85" alt="A peaceful yoga practice in nature" />
+            </div>
+            <div className="hero-photo-caption">
+              <span className="caption-dot"></span>
+              A calmer way forward
+            </div>
             <div className="wellness-wheel">
               <div className="wheel-center">
                 <div className="wheel-center-inner">
@@ -397,7 +404,7 @@ function App() {
               <div className="dim-card-right">
                 <div className="dim-visual-wrap">
                   <div className="dim-visual-image">
-                    <img src={`https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=${encodeURIComponent(activeDim.id + ' wellness lifestyle ' + activeDim.title + ' holistic balance serene peaceful modern aesthetic bright vibrant')}&image_size=square_hd`} alt={activeDim.title} />
+                    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85" alt={`${activeDim.title} in nature`} />
                   </div>
                   <div className="dim-visual-accent" style={{ borderColor: activeDim.color }}></div>
                   <div className="dim-glow" style={{ background: `radial-gradient(circle, ${activeDim.color}33, transparent 70%)` }}></div>
@@ -549,7 +556,7 @@ function App() {
             </div>
             <div className="cta-visual">
               <div className="cta-image-wrap">
-                <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=joyful%20radiant%20person%20standing%20arms%20open%20sunrise%20mountains%20peaceful%20serene%20wellness%20freedom%20happiness&image_size=portrait_4_3" alt="Start your journey" />
+                <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=1200&q=85" alt="Peaceful yoga and mindfulness practice" />
               </div>
               <div className="cta-float-1">
                 <div className="cta-float-icon">✨</div>
@@ -578,7 +585,7 @@ function App() {
                 <div className="logo-mark">
                   <svg width="22" height="22" viewBox="0 0 48 46" fill="none">
                     <path fill="url(#footerLogoGrad)" d="M25.946 44.938c-.664.845-2.021.375-2.021-.698V33.937a2.26 2.26 0 0 0-2.262-2.262H10.287c-.92 0-1.456-1.04-.92-1.788l7.48-10.471c1.07-1.497 0-3.578-1.842-3.578H1.237c-.92 0-1.456-1.04-.92-1.788L10.013.474c.214-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.471c-1.07 1.498 0 3.579 1.842 3.579h11.377c.943 0 1.473 1.088.89 1.83L25.947 44.94z"/>
-                    <defs><linearGradient id="footerLogoGrad" x1="0" y1="0" x2="48" y2="46" gradientUnits="userSpaceOnUse"><stop stopColor="#a855f7"/><stop offset="1" stopColor="#6d28d9"/></linearGradient></defs>
+                    <defs><linearGradient id="footerLogoGrad" x1="0" y1="0" x2="48" y2="46" gradientUnits="userSpaceOnUse"><stop stopColor="#62dcb5"/><stop offset="1" stopColor="#087054"/></linearGradient></defs>
                   </svg>
                 </div>
                 <span className="logo-text">HiWox</span>
