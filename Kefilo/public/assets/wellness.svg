@@ -1,0 +1,17 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" rx="48" fill="#102B22"/>
+  <circle cx="600" cy="600" r="420" fill="url(#bg)"/>
+  <rect x="300" y="260" width="600" height="620" rx="60" fill="#FFF8E8"/>
+  <rect x="390" y="330" width="420" height="220" rx="40" fill="#5BCB77"/>
+  <path d="M520 560C520 500 570 450 630 450H650C710 450 760 500 760 560V590C760 650 710 700 650 700H630C570 700 520 650 520 590V560Z" fill="#F6C04A"/>
+  <circle cx="620" cy="520" r="80" fill="#FF7A59"/>
+  <path d="M456 810C486 750 616 750 646 810" stroke="#4F8F61" stroke-width="24" stroke-linecap="round"/>
+  <path d="M470 910C514 860 706 860 750 910" stroke="#D0F1D7" stroke-width="18" stroke-linecap="round"/>
+  <path d="M528 348C528 300 564 264 612 264H628C676 264 712 300 712 348V368H528V348Z" fill="#F2A65A"/>
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 600) rotate(90) scale(420)">
+      <stop stop-color="#34D399"/>
+      <stop offset="1" stop-color="#0A1A14"/>
+    </radialGradient>
+  </defs>
+</svg>
